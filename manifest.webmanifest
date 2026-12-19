@@ -1,0 +1,10 @@
+{
+	"name": "Video-Test",
+	"short_name": "Video-Test",
+	"start_url": "./",
+	"scope": "./",
+	"display": "standalone",
+	"background_color": "#1F1E1E",
+	"theme_color": "#1F1E1E",
+	"icons": [{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }]
+}

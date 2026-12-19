@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="de">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="robots" content="noindex, nofollow" />
+		<meta name="theme-color" content="#1f1e1e" />
+		<title>Video-Test</title>
+		<link rel="manifest" href="./manifest.webmanifest" />
+		<link rel="apple-touch-icon" href="./icon-192.png" />
+		<script type="module" crossorigin src="./assets/index-pZhlH7JP.js"></script>
+		<link rel="stylesheet" crossorigin href="./assets/index-Df9h3Kiy.css">
+	</head>
+	<body>
+		<main>
+			<header>
+				<h1>Klappt Teilen auf deinem Handy?</h1>
+				<p class="muted">
+					Die Spielzüge sind erfunden. Alles passiert auf deinem Handy, die Seite überträgt nichts.
+				</p>
+			</header>
+
+			<section id="choose">
+				<h2>Datei erzeugen</h2>
+				<fieldset>
+					<legend>Spielzug</legend>
+					<div class="choice" id="samples"></div>
+				</fieldset>
+				<fieldset>
+					<legend>Format</legend>
+					<div class="choice" id="formats"></div>
+				</fieldset>
+				<button id="render" class="main" disabled>Erzeugen</button>
+				<progress id="bar" max="1" value="0" hidden aria-label="Fortschritt"></progress>
+				<button id="cancel" hidden>Abbrechen</button>
+				<p id="status" role="status"></p>
+				<canvas id="canvas"></canvas>
+				<div id="result" hidden>
+					<div id="preview"></div>
+					<button id="send" class="main">Senden</button>
+					<p id="noshare" hidden>
+						Dieses Gerät kann die Datei nicht direkt teilen. Bitte herunterladen.
+					</p>
+					<a id="download" class="button">Herunterladen</a>
+				</div>
+			</section>
+
+			<section>
+				<h2>Wie kam es in WhatsApp an?</h2>
+				<p class="muted">
+					Schick jede Datei an einen Chat mit dir selbst und kreuze an. „Video (Ersatzweg)“ nur
+					testen, wenn „Video“ nicht klappt.
+				</p>
+				<div id="answers"></div>
+				<label for="note">Notiz, z. B. was beim Sperren des Bildschirms passiert</label>
+				<textarea id="note"></textarea>
+			</section>
+
+			<section>
+				<h2>Ergebnis</h2>
+				<button id="copy" class="main">Ergebnis kopieren</button>
+				<p id="copied" role="status"></p>
+				<pre id="report"></pre>
+				<button id="reset">Ergebnis leeren</button>
+			</section>
+
+			<section>
+				<h2>Was dein Gerät kann</h2>
+				<ul id="checks"></ul>
+			</section>
+		</main>
+	</body>
+</html>
